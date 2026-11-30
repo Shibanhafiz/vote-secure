@@ -1,0 +1,57 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Databases and runtime data
+*.db
+*.sqlite
+*.sqlite3
+instance/
+*.bak
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python caches and build outputs
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+
+# Logs and reports
+*.log
+logs/
+pip-audit-report.json
+
+# Archives and staging copies
+*.zip
+*.tar
+*.tar.gz
+*.rar
+outputs/
+package_stage*/
+Vote-Secure-GitHub/

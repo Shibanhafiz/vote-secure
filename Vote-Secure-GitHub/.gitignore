@@ -1,9 +1,0 @@
-.env
-*.db
-instance/
-venv/
-__pycache__/
-*.py[cod]
-.pytest_cache/
-.mypy_cache/
-pip-audit-report.json
